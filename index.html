@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI calculator</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>BMI CALCULATOR</h1>
+        <label for="height">Height (in meters):</label>
+        <input type="number" id="height" placeholder="Enter height">
+
+        <label for="weight">Weight(in kilograms):</label>
+        <input type="number" id="weight" placeholder="Enter weight">
+        <div>
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        </div>
+        <p>Your BMI: <span id="bmiValue"></span></p>
+        <p>Category: <span id="bmiCategory"></span></p>
+        <footer>© 2025 BMI Calculator App</footer>
+    </div>
+    <script src="/script.js"></script>
+</body>
+</html>
